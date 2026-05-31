@@ -24,17 +24,26 @@
         <p>We use <strong>Firebase Analytics</strong> (Google) to understand how the game is used—for example which screens players open, when levels are completed, and shop interactions. This helps us improve difficulty, onboarding, and stability.</p>
         <ul>
           <li>We do <strong>not</strong> use the advertising identifier (IDFA) and do <strong>not</strong> show the App Tracking Transparency prompt.</li>
-          <li>Analytics is <strong>not</strong> used for cross-app tracking or ads.</li>
+          <li>Firebase Analytics is <strong>not</strong> used for cross-app tracking.</li>
           <li>Events are aggregated gameplay actions (screen views, button taps, level outcomes). We do <strong>not</strong> send typed words, dictionary content, or full save files to analytics.</li>
           <li>An anonymous installation identifier is stored on your device to group events in reports. It is not your name, email, or Apple ID.</li>
         </ul>
         <p>You can stop analytics collection by deleting the app. Firebase retention follows <a href="https://policies.google.com/privacy">Google&rsquo;s analytics policies</a>.</p>
 
+        <h2>Ads</h2>
+        <p>The app uses <strong>Google AdMob</strong> to show optional advertising.</p>
+        <ul>
+          <li>Banner ads may appear in the Tasks and Hints bottom sheets, outside the active word board.</li>
+          <li>Rewarded video ads are shown only after you choose them, for example to double a coin reward or unlock a timed free hint.</li>
+          <li>If a <strong>No Ads</strong> entitlement is active, banner ads are removed. Rewarded video ads remain optional because they grant a reward when you choose to watch them.</li>
+        </ul>
+        <p>AdMob may process advertising data, device identifiers, and ad interaction events to serve and measure ads. We do <strong>not</strong> send typed words, dictionary content, or full save files to AdMob.</p>
+
         <h2>Purchases</h2>
-        <p>Optional coin purchases are processed by Apple through the App Store. Words Game Offline receives purchase status from StoreKit to grant coins, but payment details are handled by Apple.</p>
+        <p>Optional coin purchases and any active No Ads entitlement are processed by Apple through the App Store. Words Game Offline receives purchase status from StoreKit to grant coins or unlock No Ads, but payment details are handled by Apple.</p>
 
         <h2>Network Use</h2>
-        <p>The core game works offline. Network access may be used for Firebase Analytics, Apple system services for App Store purchases, and TestFlight or App Store distribution.</p>
+        <p>The core levels work offline. Network access may be used for Firebase Analytics, Google AdMob ads, Apple system services for App Store purchases and code redemption, and TestFlight or App Store distribution.</p>
 
         <h2>Contact</h2>
         <p>For privacy questions, use the <a href="../support/">support page</a> for this app.</p>
